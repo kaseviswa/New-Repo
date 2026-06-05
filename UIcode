@@ -1,3 +1,4 @@
+#UI Version 2.1
 html<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -43,7 +44,7 @@ html<!DOCTYPE html>
 
     <main>
         <p>This is a simple web page built with HTML and CSS.</p>
-        <button onclick="alert('Hello! Thanks for clicking.')">Click Me</button>
+        <button onclick="alert('Updated Welcome message.')">Click Me</button>
     </main>
 
 </body>
